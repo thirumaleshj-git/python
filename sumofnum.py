@@ -1,0 +1,9 @@
+x = 0
+sum1 = 0
+final = " "
+n = 5  
+while x <= n:
+    sum1 = sum1 + x
+    x = x + 3
+    final = final + str(x) + "+"
+print(final, "=", sum1)
