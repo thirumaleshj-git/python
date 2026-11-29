@@ -1,0 +1,10 @@
+year=days//365
+y=days%365
+month=y//30
+m=y%30
+week=m//7
+day=m%7
+print(year,"years")
+print(month,"month")
+print(week,"weeks")
+print(day,"days")
