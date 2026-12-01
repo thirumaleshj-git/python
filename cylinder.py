@@ -1,0 +1,6 @@
+h=int(input("enter the height"))
+r=int(input("enter the radius"))
+volume=(22/7* r**2 *h)
+surface_area=(2*22/7* r*(r+h))
+print(volume)
+print(surface_area)
